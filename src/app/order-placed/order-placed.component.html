@@ -1,1 +1,35 @@
-<p>order-placed works!</p>
+<div class="order-container" *ngIf="orderDetails">
+  <h2>🎉 Order Confirmed!</h2>
+
+  <p>🆔 Order ID: <b>{{ orderDetails.id }}</b></p>
+  <p>📌 Status: <b>{{ orderDetails.status }}</b></p>
+  <p>🕒 Placed At: {{ orderDetails.placedAt | date:'short' }}</p>
+  <p>⏳ Estimated Delivery: <b>{{ orderDetails.estimatedMinutes }} minutes</b></p>
+
+  <h3>📦 Items</h3>
+  <table class="order-table">
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of orderDetails.items">
+        <td>{{ item.name }}</td>
+        <td>{{ item.quantity }}</td>
+        <td>₹{{ item.price }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>🚴 Delivery Partner</h3>
+  <p><b>Name:</b> {{ orderDetails.deliveryPartner }}</p>
+  <p><b>Phone:</b> {{ orderDetails.deliveryPhone }}</p>
+  <p><b>Vehicle:</b> {{ orderDetails.deliveryVehicle }}</p>
+
+  <div class="actions">
+    <button class="btn-back" (click)="goToMenu()">⬅️ Back to Menu</button>
+  </div>
+</div>

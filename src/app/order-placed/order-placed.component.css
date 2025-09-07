@@ -1,0 +1,55 @@
+.order-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.order-container h2 {
+  text-align: center;
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.order-container h3 {
+  margin-top: 20px;
+  color: #444;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.order-table th, .order-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.order-table th {
+  background: #f8f9fa;
+}
+
+.actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn-back {
+  background: #007bff;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-back:hover {
+  background: #0056b3;
+}
